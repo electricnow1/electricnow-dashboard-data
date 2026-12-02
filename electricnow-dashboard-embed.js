@@ -17716,7 +17716,7 @@ window.ELECTRICNOW_DASHBOARD_DATA = {
   "monthlyTrendNote": "Rolling 28-day trend covers Nov 2-Nov 29, 2026 and compares against Oct 5-Nov 1, 2026 where summary comparisons are available.",
   "lastUpdated": "November 30, 2026 (Pacific)",
   "lastUpdatedIso": "2026-11-30T21:24:24.075745+00:00",
-  "generatedAtIso": "2026-11-30T21:24:24.075745+00:00",
+  "generatedAtIso": "2026-12-02T10:34:55+00:00",
   "reportingPeriod": "Nov 23-Nov 29, 2026",
   "rolling28Summary": {
     "period": "Nov 2-Nov 29, 2026",
@@ -19150,7 +19150,8 @@ window.ELECTRICNOW_DASHBOARD_DATA = {
     "repulledActiveUsers": 2196,
     "repulledSessions": 5629,
     "note": "Prior week as published on Nov 23 versus the Nov 30 re-pull; both changes are under 5%, so no ga4Revisions entry is needed."
-  }
+  },
+  "correctionAppliedAt": "2026-12-02T10:34:55+00:00"
 }
 let data = window.DASHBOARD_DATA || window.ELECTRICNOW_DASHBOARD_DATA;
 function _enRowIsLive(row) {
