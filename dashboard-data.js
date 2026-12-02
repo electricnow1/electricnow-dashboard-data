@@ -3021,7 +3021,7 @@ window.DASHBOARD_DATA = {
     "deltasLabel": "vs previous 7 days"
   },
   "plainEnglishInsights": [
-    "This week's most positive signal is a Black Friday sales jump with growing viewing: DotStudios TVOD sales rose to 28 purchases / $442.69 from 7 / $169.93 (+160.5%), led by 20 Black Friday Sale purchases of The Librarians; Stripe web charges rose to 15 / $178.84 from 1 / $20.99, and Apple in-app sales rose to $210.52 from $85.97. Platform users rose 12.4% to 2,468, new users 25.6%, engaged hours 24.1% to 4,768, on-demand viewers 37.0% to 692, and video-complete users 42.9%; DotStudios app installs rose to 593 (+8.6%) and in-app ad fill improved to 91.1% from 87.2%. Also up: new users rose 25.6% to 667; live channel viewers rose 10.3% to 386; video-complete users rose 42.9% to 243; Roku daily viewers rose 5.4% to 196; Roku installs rose 0.9% to 116; DotStudios video views rose 17.1% to 10,544. Caveats: on-demand start events fell 12.2% even as more people started videos; Roku uninstalls (117) slightly exceeded installs (116); Apple free downloads fell 8.3%. Roku sales are stale (no Nov 23-Nov 29 Sales Activity Report yet), so this week's visible platform sales total is not shown; Roku App Engagement is the latest available Nov 21-Nov 27 window; Ionic and Meta are stale; Google Ads delivered nothing for a seventh week. Five Apple Bundle 10 sales have no DotStudios match and are with Michael.",
+    "This week's most positive signal is a Black Friday sales jump with growing viewing: corrected Nov 23-Nov 29 sales reached 41 purchases / $572.56 (DotStudios 28 / $442.69, up from 7 / $169.93, plus 13 Apple and Roku sales DotStudios is missing), led by 33 Black Friday $9.99 purchases of The Librarians: The Next Chapter Season 2; Stripe web charges rose to 15 / $178.84 from 1 / $20.99, and Apple in-app sales rose to $210.52 from $85.97. Platform users rose 12.4% to 2,468, new users 25.6%, engaged hours 24.1% to 4,768, on-demand viewers 37.0% to 692, and video-complete users 42.9%; DotStudios app installs rose to 593 (+8.6%) and in-app ad fill improved to 91.1% from 87.2%. Also up: new users rose 25.6% to 667; live channel viewers rose 10.3% to 386; video-complete users rose 42.9% to 243; Roku daily viewers rose 5.4% to 196; Roku installs rose 0.9% to 116; DotStudios video views rose 17.1% to 10,544. Caveats: on-demand start events fell 12.2% even as more people started videos; Roku uninstalls (117) slightly exceeded installs (116); Apple free downloads fell 8.3%. Roku sales are now in (9 / $100.91, applied Dec 2), so visible platform sales are complete at $490.27; Roku App Engagement is the latest available Nov 21-Nov 27 window; Ionic and Meta are stale; Google Ads delivered nothing for a seventh week. Five Apple and eight Roku $9.99 sales have no DotStudios match and are with Michael.",
     "Internal GA4 pull, property 497892271: 2,468 platform users, 6,235 sessions, 4,768.3 engaged hours (+24.1%); engagement rate 83.70% versus 82.02% prior. By platform: web 1,406 users / 3,559 sessions, iOS 680 / 1,411, Android 559 / 1,367 (platform users overlap; do not add). The re-pulled prior week (2,196 users, 5,629 sessions) is within 1% of what was published on Nov 23 (2,193 users, 5,651 sessions), so no revision above 5% needs disclosure. Landing-page traffic is excluded from the headline and counts as acquisition only.",
     "Viewing: 918 video-start users versus 758; on-demand viewers 692 versus 505 (7,128 starts versus 6,355); live channel viewers 386 versus 350; live play events 4,923 versus 3,961; video-complete users 243 versus 170. Groups overlap; do not add. Live/FAST channels on the live_channels.json roster (including detected channels pending team confirmation) are excluded from on-demand lists; no new live channel names were detected this week.",
     "Verdict: acceptable but needs proof of viewing; historical Roku costs were concerning. (1) Paid ads are not shown to be growing the platform: Google Ads reported zero delivery (0 paid-campaign impressions, $0 spend) for Nov 23-Nov 29, the seventh straight week, and no fresh Meta delivery report exists, so this week's changes (users +12.4%, on-demand viewers +37.0%, DotStudios installs 593) are organic or unattributed. (2) Current acquisition costs cannot be judged: there was no measurable paid spend this week, Meta reporting is stale (last flight Aug 4-26, $11,667.32 for 1,032 downloads, $11.31 per download, which is acceptable for an install if those users watch), and historical Roku best cost per install above $60 was too expensive. (3) No fresh campaign, platform, age, gender or device breakdown shows targeting narrowing. (4) Meta remains the more promising limited test per Nathan, not a verified current winner over Google; no newer Meta-only report from Nathan has arrived (last measured flight Aug 4-26). (5) Paid spend cannot be tied to this week's sales or viewing; true ROAS cannot be stated without reconciled ad-server revenue and complete sales coverage. Paid-campaign impressions (0 on Google this week) are separate from in-app ad impressions (DotStudios 14,560 this week) and Ionic ad impressions (last full week 38,057). (6) Tests: confirm Roku pause and Meta status; plan the $5k Roku ad credit as a measured test; separate iOS/Android and retargeting; test show-led creative (the Black Friday sale showed price-led promotion moves purchases, so a measured paid test around the next promotion is a natural window); optimize first play and seven-day return; exclude weak-viewing segments.",
@@ -3029,9 +3029,9 @@ window.DASHBOARD_DATA = {
     "Week context: the Black Friday sale ran from Nov 24 (The Librarians: The Next Chapter Season 2 discounted to $9.99), Thanksgiving fell on Nov 26, and Michael Johnson reported the iOS price-tier issue resolved on Nov 24. DotStudios delivered the ElectricNOW app to VIZIO on Nov 24 with only two FAST channels; its effect is not yet measurable. The sale likely drove much of this week's purchase jump.",
     "DotStudios TVOD: 28 purchases / $442.69 net from 25 buyers versus 7 / $169.93 in Nov 16-Nov 22 (+300.0% purchases, +160.5% dollars); 28 charge rows, no adjustments. Black Friday: 20 Black Friday Sale purchases at $9.99 (web 10, Android 10). By device: web 13 / $160.85, Android 11 / $120.89, Apple 3 / $139.96, Roku 1 / $20.99. By title: The Librarians 22 / $240.77, The Ark 4 / $81.94, Leverage 1 / $89.99, Almost Paradise 1 / $29.99. Stripe (14 purchases / $170.84 plus one $8.00 subscription update) ties to the 13 web rows / $160.85 except one $9.99 charge at 6:34 PM PT Nov 29, which DotStudios dates Nov 30 (UTC). Apple only partly ties (see Apple note).",
     "Fresh Apple App Store Connect, Nov 23-Nov 29 (Apple's 7-day window matches the dashboard week): 52 units (+2.0% versus Apple's prior 7 days): 44 free downloads (-8.3%), 8 in-app purchases (+166.7%). In-app sales $210.52 (+145%): Australia $140.59 (Purchase Bundle 90 $105.44, Bundle 30 $35.14) and United States $69.94 (Bundle 10 5 x $9.99 = $49.95, Bundle 20 $19.99). Partial tie to DotStudios' 3 apple-device purchases / $139.96: the Australian Bundle 90/30 pair is DotStudios' $89.99 + $29.99 at Apple's AU store price, and Bundle 20 ties; Apple's 5 US Bundle 10 sales ($49.95, likely Black Friday $9.99 Librarians: The Next Chapter S2) have no DotStudios apple rows and were flagged to Michael Nov 30. Apple is never added to DotStudios. Daily Apple values were not provided, and Apple's separate transaction count is not reported (8 in-app units are shown).",
-    "Visible platform sales are incomplete this week: Stripe 15 charges / $178.84 and Apple 8 in-app purchases / $210.52 are fresh ($389.36 together), but Roku's Sales Activity Report for Nov 23-Nov 29 had not arrived by the Nov 30 run (last report: Nov 16-Nov 22, 2 / $41.98, stale). No visible total or week-over-week change is shown until Roku arrives. Last week's complete visible total was $148.94 from 6 purchases. DotStudios shows 1 Roku-device purchase / $20.99 as a cross-check. Visible platform sales are never total ElectricNOW sales (Google Play/Android, 11 / $120.89 in DotStudios, is not a visible source). Never add overlapping DotStudios $442.69.",
+    "Visible platform sales (Stripe + Roku + Apple): $490.27 from 32 purchases versus $148.94 from 6 in Nov 16-Nov 22 (+229.2%). Stripe web 15 charges / $178.84 (prior 1 / $20.99); Roku 9 / $100.91 (prior 2 / $41.98; Roku report applied Dec 2); Apple 8 / $210.52 (prior 3 / $85.97). All three sources are now fresh, so this week's visible total is complete. Visible platform sales are never total ElectricNOW sales (Google Play/Android, 11 / $120.89 in DotStudios, is not a visible source). Corrected Nov 23-Nov 29 sales total: 41 purchases / $572.56 = DotStudios' 28 / $442.69 plus 13 store sales DotStudios is missing (Apple 5 x $9.99 = $49.95; Roku 8 x $9.99 = $79.92).",
     "DotStudios app installs 593 versus 546 (+8.6%; web 386, iOS 101, Android 106); DotStudios video views 10,544 versus 9,008 (+17.1%); in-app ad impressions 14,560 on 15,984 requests (fill 91.1% versus 87.2% on 21,944 requests the week before). In-app ad impressions are ad-server delivery inside the app, not paid-campaign impressions, and are not revenue. The DotStudios video-views export dates most views to Nov 29, so its daily split is not reliable; the weekly total is used.",
-    "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only.",
+    "Fresh Roku Sales: Nov 23-Nov 29, 2026, 9 purchases / $100.91 (developer share $80.71): 8 Purchase Bundle 10 at $9.99 (Nov 24, Nov 26, Nov 27, Nov 28 and 4 on Nov 29; treated as the Librarians: The Next Chapter Season 2 Black Friday deal because they match the deal price and Roku sold no $9.99 product earlier in November) and 1 Purchase Bundle 21 at $20.99 (Nov 26), versus 2 / $41.98 in Nov 16-Nov 22, 2026. Source: Roku Sales Activity Report (Transaction Date rows Nov 24-Nov 29), forwarded by Michael Johnson on Dec 1, 2026 and applied Dec 2. DotStudios' export shows only 1 Roku-device purchase / $20.99 (the Bundle 21); the 8 $9.99 Roku sales are missing from DotStudios and are with Michael. One more $9.99 Roku sale on Nov 30 falls outside this week.",
     "Roku App Engagement (latest available, stale offset window): Nov 21-Nov 27 (Sat-Fri, from the Nov 29 report; two days behind the dashboard week; no Nov 30 report had arrived), 2,040 hours, 196 average daily viewers, 89.22 minutes/viewer, 116 installs / 117 uninstalls (same-offset prior Nov 14-Nov 20: 1,738 hours, 186 viewers, 80.14 min, 115 installs / 86 uninstalls). For reference, the exact prior dashboard week Nov 16-Nov 22 (Nov 24 report) was 1,844 hours, 189 viewers, 83.74 min. Separate from GA4; TRC off-app excluded.",
     "Fresh Stripe: Nov 23-Nov 29, 2026, 15 successful charges / $178.84 (14 purchases / $170.84: 11 Black Friday Sale at $9.99, 2 Purchase Bundle 20 at $19.98, 1 Season Pass $20.99; plus one $8.00 subscription update on Nov 24), 1 failed $8.00 charge (Nov 28) and $0 refunds, versus 1 / $20.99 in Nov 16-Nov 22, 2026. Ties to DotStudios' 13 web purchases / $160.85 except one $9.99 charge at 6:34 PM PT Nov 29 that DotStudios dates Nov 30 (UTC). Stripe overlaps DotStudios web sales and is never added to DotStudios totals.",
     "STALE manual: no weekly 'Ionic Ad Revenue' email (Mon-Sun Ionic180DayReport CSV) covering any week after Nov 1 had arrived from Michael Johnson by the Nov 30 run (latest is 'Ionic Ad Revenue 11012026', received Nov 1). Michael's Nov 30 'Elemental/Ionic Month over Month Ad-Revenue Performance' spreadsheet is a monthly summary, not a Mon-Sun weekly export, so it is not used for this card. The last full Mon-Sun week (Oct 26-Nov 1) is preserved, not zeroed: $121.05 gross ad-partner revenue, 38,057 impressions, $3.18 per 1,000 impressions, its best week since Jul 6-12 but still only about 22% of the June-early July average of $555.50 per week. Ionic is gross ad-partner revenue (not net and not ROAS); its impressions are counted separately from DotStudios in-app impressions and are never added to them.",
@@ -3048,7 +3048,7 @@ window.DASHBOARD_DATA = {
   ],
   "salesSummary": {
     "sourceLabel": "Visible platform sales: mixed source dates",
-    "sourceDetail": "DotStudios TVOD: 28 purchases / $442.69 net from 25 buyers versus 7 / $169.93 in Nov 16-Nov 22 (+300.0% purchases, +160.5% dollars); 28 charge rows, no adjustments. Black Friday: 20 Black Friday Sale purchases at $9.99 (web 10, Android 10). By device: web 13 / $160.85, Android 11 / $120.89, Apple 3 / $139.96, Roku 1 / $20.99. By title: The Librarians 22 / $240.77, The Ark 4 / $81.94, Leverage 1 / $89.99, Almost Paradise 1 / $29.99. Stripe (14 purchases / $170.84 plus one $8.00 subscription update) ties to the 13 web rows / $160.85 except one $9.99 charge at 6:34 PM PT Nov 29, which DotStudios dates Nov 30 (UTC). Apple only partly ties (see Apple note). Visible platform sales are incomplete this week: Stripe 15 charges / $178.84 and Apple 8 in-app purchases / $210.52 are fresh ($389.36 together), but Roku's Sales Activity Report for Nov 23-Nov 29 had not arrived by the Nov 30 run (last report: Nov 16-Nov 22, 2 / $41.98, stale). No visible total or week-over-week change is shown until Roku arrives. Last week's complete visible total was $148.94 from 6 purchases. DotStudios shows 1 Roku-device purchase / $20.99 as a cross-check. Visible platform sales are never total ElectricNOW sales (Google Play/Android, 11 / $120.89 in DotStudios, is not a visible source). Never add overlapping DotStudios $442.69.",
+    "sourceDetail": "DotStudios TVOD: 28 purchases / $442.69 net from 25 buyers versus 7 / $169.93 in Nov 16-Nov 22 (+300.0% purchases, +160.5% dollars); 28 charge rows, no adjustments. Black Friday: 20 Black Friday Sale purchases at $9.99 (web 10, Android 10). By device: web 13 / $160.85, Android 11 / $120.89, Apple 3 / $139.96, Roku 1 / $20.99. By title: The Librarians 22 / $240.77, The Ark 4 / $81.94, Leverage 1 / $89.99, Almost Paradise 1 / $29.99. Stripe (14 purchases / $170.84 plus one $8.00 subscription update) ties to the 13 web rows / $160.85 except one $9.99 charge at 6:34 PM PT Nov 29, which DotStudios dates Nov 30 (UTC). Apple only partly ties (see Apple note). Visible platform sales (Stripe + Roku + Apple): $490.27 from 32 purchases versus $148.94 from 6 in Nov 16-Nov 22 (+229.2%). Stripe web 15 charges / $178.84 (prior 1 / $20.99); Roku 9 / $100.91 (prior 2 / $41.98; Roku report applied Dec 2); Apple 8 / $210.52 (prior 3 / $85.97). All three sources are now fresh, so this week's visible total is complete. Visible platform sales are never total ElectricNOW sales (Google Play/Android, 11 / $120.89 in DotStudios, is not a visible source). Corrected Nov 23-Nov 29 sales total: 41 purchases / $572.56 = DotStudios' 28 / $442.69 plus 13 store sales DotStudios is missing (Apple 5 x $9.99 = $49.95; Roku 8 x $9.99 = $79.92).",
     "stripe": {
       "status": "fresh",
       "sourceLabel": "Stripe connector source check",
@@ -3081,9 +3081,9 @@ window.DASHBOARD_DATA = {
     },
     "roku": {
       "sourceLabel": "Roku-visible sales",
-      "sourceDetail": "Roku-visible sales come from the latest emailed Roku Sales Activity Report. The November 23, 2026 at 8:25 AM PST email was processed and Nov 16-Nov 22, 2026 Roku-only rows are shown as a source check, not added to DotStudios totals.",
-      "reportEmailDate": "2026-11-23T16:25:00+00:00",
-      "reportGenerated": "November 23, 2026 at 8:25 AM PST",
+      "sourceDetail": "Roku-visible sales come from the Roku Sales Activity Report. Roku Sales Activity Report (Transaction Date rows Nov 24-Nov 29), forwarded by Michael Johnson on Dec 1, 2026 and applied Dec 2; Nov 23-Nov 29 Roku rows are shown as a source check.",
+      "reportEmailDate": "2026-12-02T00:45:04+00:00",
+      "reportGenerated": "Forwarded by Michael Johnson, Dec 1, 2026",
       "baselineWindow": {
         "label": "Roku launch baseline",
         "range": "Apr 13-Apr 19, 2026",
@@ -3197,33 +3197,64 @@ window.DASHBOARD_DATA = {
         "staleNote": "Stale: newer Roku emails were found but Outlook returned no attachments. Last extracted sales are Sep 7-Sep 13; app engagement is Sep 6-Sep 12. Preserved figures are not current-week totals."
       },
       "thisWeek": {
-        "label": "Roku sales, last report (stale: Nov 16-Nov 22, 2026)",
-        "range": "Nov 16-Nov 22, 2026",
-        "purchases": 2,
-        "purchaseRevenue": 41.98,
-        "developerRevShare": 33.58,
-        "revenuePerPurchase": 20.99,
-        "status": "stale_preserved_no_fresh_pull",
-        "note": "Roku Sales Activity is a Roku-only source check and overlaps DotStudios device=roku rows; it is not added to DotStudios totals.",
+        "label": "Roku sales, Nov 23-Nov 29, 2026",
+        "range": "Nov 23-Nov 29, 2026",
+        "purchases": 9,
+        "purchaseRevenue": 100.91,
+        "developerRevShare": 80.71,
+        "revenuePerPurchase": 11.21,
+        "status": "fresh",
+        "note": "Roku Sales Activity is a Roku-only source check. DotStudios' roku-device rows show only 1 of these 9 purchases; the 8 $9.99 sales are added to the corrected weekly total because DotStudios is missing them.",
         "payments": [
           {
-            "date": "Nov 18",
-            "createdAt": "2026-11-18",
+            "date": "Nov 29",
+            "createdAt": "2026-11-29",
+            "amount": 39.96,
+            "developerRevShare": 31.96,
+            "description": "Roku - Purchase Bundle 10",
+            "source": "Roku"
+          },
+          {
+            "date": "Nov 28",
+            "createdAt": "2026-11-28",
+            "amount": 9.99,
+            "developerRevShare": 7.99,
+            "description": "Roku - Purchase Bundle 10",
+            "source": "Roku"
+          },
+          {
+            "date": "Nov 27",
+            "createdAt": "2026-11-27",
+            "amount": 9.99,
+            "developerRevShare": 7.99,
+            "description": "Roku - Purchase Bundle 10",
+            "source": "Roku"
+          },
+          {
+            "date": "Nov 26",
+            "createdAt": "2026-11-26",
             "amount": 20.99,
             "developerRevShare": 16.79,
             "description": "Roku - Purchase Bundle 21",
             "source": "Roku"
           },
           {
-            "date": "Nov 16",
-            "createdAt": "2026-11-16",
-            "amount": 20.99,
-            "developerRevShare": 16.79,
-            "description": "Roku - Purchase Bundle 21",
+            "date": "Nov 26",
+            "createdAt": "2026-11-26",
+            "amount": 9.99,
+            "developerRevShare": 7.99,
+            "description": "Roku - Purchase Bundle 10",
+            "source": "Roku"
+          },
+          {
+            "date": "Nov 24",
+            "createdAt": "2026-11-24",
+            "amount": 9.99,
+            "developerRevShare": 7.99,
+            "description": "Roku - Purchase Bundle 10",
             "source": "Roku"
           }
-        ],
-        "staleNote": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only."
+        ]
       },
       "currentCompleteWeek": {
         "label": "Roku sales last week",
@@ -3238,33 +3269,64 @@ window.DASHBOARD_DATA = {
         "staleNote": "Stale: newer Roku emails were found but Outlook returned no attachments. Last extracted sales are Sep 7-Sep 13; app engagement is Sep 6-Sep 12. Preserved figures are not current-week totals."
       },
       "weekToDate": {
-        "label": "Roku sales, last report (stale: Nov 16-Nov 22, 2026)",
-        "range": "Nov 16-Nov 22, 2026",
-        "purchases": 2,
-        "purchaseRevenue": 41.98,
-        "developerRevShare": 33.58,
-        "revenuePerPurchase": 20.99,
-        "status": "stale_preserved_no_fresh_pull",
-        "note": "Roku Sales Activity is a Roku-only source check and overlaps DotStudios device=roku rows; it is not added to DotStudios totals.",
+        "label": "Roku sales, Nov 23-Nov 29, 2026",
+        "range": "Nov 23-Nov 29, 2026",
+        "purchases": 9,
+        "purchaseRevenue": 100.91,
+        "developerRevShare": 80.71,
+        "revenuePerPurchase": 11.21,
+        "status": "fresh",
+        "note": "Roku Sales Activity is a Roku-only source check. DotStudios' roku-device rows show only 1 of these 9 purchases; the 8 $9.99 sales are added to the corrected weekly total because DotStudios is missing them.",
         "payments": [
           {
-            "date": "Nov 18",
-            "createdAt": "2026-11-18",
+            "date": "Nov 29",
+            "createdAt": "2026-11-29",
+            "amount": 39.96,
+            "developerRevShare": 31.96,
+            "description": "Roku - Purchase Bundle 10",
+            "source": "Roku"
+          },
+          {
+            "date": "Nov 28",
+            "createdAt": "2026-11-28",
+            "amount": 9.99,
+            "developerRevShare": 7.99,
+            "description": "Roku - Purchase Bundle 10",
+            "source": "Roku"
+          },
+          {
+            "date": "Nov 27",
+            "createdAt": "2026-11-27",
+            "amount": 9.99,
+            "developerRevShare": 7.99,
+            "description": "Roku - Purchase Bundle 10",
+            "source": "Roku"
+          },
+          {
+            "date": "Nov 26",
+            "createdAt": "2026-11-26",
             "amount": 20.99,
             "developerRevShare": 16.79,
             "description": "Roku - Purchase Bundle 21",
             "source": "Roku"
           },
           {
-            "date": "Nov 16",
-            "createdAt": "2026-11-16",
-            "amount": 20.99,
-            "developerRevShare": 16.79,
-            "description": "Roku - Purchase Bundle 21",
+            "date": "Nov 26",
+            "createdAt": "2026-11-26",
+            "amount": 9.99,
+            "developerRevShare": 7.99,
+            "description": "Roku - Purchase Bundle 10",
+            "source": "Roku"
+          },
+          {
+            "date": "Nov 24",
+            "createdAt": "2026-11-24",
+            "amount": 9.99,
+            "developerRevShare": 7.99,
+            "description": "Roku - Purchase Bundle 10",
             "source": "Roku"
           }
-        ],
-        "staleNote": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only."
+        ]
       },
       "lifetimeObserved": {
         "range": "Through Aug 3, 2026 pull",
@@ -3320,65 +3382,127 @@ window.DASHBOARD_DATA = {
           "developerRevShare": 16.79
         }
       ],
-      "note": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only.",
+      "note": "Fresh Roku Sales: Nov 23-Nov 29, 2026, 9 purchases / $100.91 (developer share $80.71): 8 Purchase Bundle 10 at $9.99 (Nov 24, Nov 26, Nov 27, Nov 28 and 4 on Nov 29; treated as the Librarians: The Next Chapter Season 2 Black Friday deal because they match the deal price and Roku sold no $9.99 product earlier in November) and 1 Purchase Bundle 21 at $20.99 (Nov 26), versus 2 / $41.98 in Nov 16-Nov 22, 2026. Source: Roku Sales Activity Report (Transaction Date rows Nov 24-Nov 29), forwarded by Michael Johnson on Dec 1, 2026 and applied Dec 2. DotStudios' export shows only 1 Roku-device purchase / $20.99 (the Bundle 21); the 8 $9.99 Roku sales are missing from DotStudios and are with Michael. One more $9.99 Roku sale on Nov 30 falls outside this week.",
       "dataFreshnessNote": "Fresh: Roku Sales Activity email (November 23, 2026 at 8:25 AM PST) parsed for Nov 16-Nov 22, 2026.",
       "currentWeek": {
-        "label": "Roku sales latest seven days (stale: last report Nov 16-Nov 22, 2026)",
-        "range": "Nov 16-Nov 22, 2026",
-        "purchases": 2,
-        "purchaseRevenue": 41.98,
-        "developerRevShare": 33.58,
-        "revenuePerPurchase": 20.99,
-        "status": "stale_preserved_no_fresh_pull",
-        "note": "Roku Sales Activity is a Roku-only source check and overlaps DotStudios device=roku rows; it is not added to DotStudios totals.",
+        "label": "Roku sales, Nov 23-Nov 29, 2026",
+        "range": "Nov 23-Nov 29, 2026",
+        "purchases": 9,
+        "purchaseRevenue": 100.91,
+        "developerRevShare": 80.71,
+        "revenuePerPurchase": 11.21,
+        "status": "fresh",
+        "note": "Roku Sales Activity is a Roku-only source check. DotStudios' roku-device rows show only 1 of these 9 purchases; the 8 $9.99 sales are added to the corrected weekly total because DotStudios is missing them.",
         "payments": [
           {
-            "date": "Nov 18",
-            "createdAt": "2026-11-18",
+            "date": "Nov 29",
+            "createdAt": "2026-11-29",
+            "amount": 39.96,
+            "developerRevShare": 31.96,
+            "description": "Roku - Purchase Bundle 10",
+            "source": "Roku"
+          },
+          {
+            "date": "Nov 28",
+            "createdAt": "2026-11-28",
+            "amount": 9.99,
+            "developerRevShare": 7.99,
+            "description": "Roku - Purchase Bundle 10",
+            "source": "Roku"
+          },
+          {
+            "date": "Nov 27",
+            "createdAt": "2026-11-27",
+            "amount": 9.99,
+            "developerRevShare": 7.99,
+            "description": "Roku - Purchase Bundle 10",
+            "source": "Roku"
+          },
+          {
+            "date": "Nov 26",
+            "createdAt": "2026-11-26",
             "amount": 20.99,
             "developerRevShare": 16.79,
             "description": "Roku - Purchase Bundle 21",
             "source": "Roku"
           },
           {
-            "date": "Nov 16",
-            "createdAt": "2026-11-16",
-            "amount": 20.99,
-            "developerRevShare": 16.79,
-            "description": "Roku - Purchase Bundle 21",
+            "date": "Nov 26",
+            "createdAt": "2026-11-26",
+            "amount": 9.99,
+            "developerRevShare": 7.99,
+            "description": "Roku - Purchase Bundle 10",
+            "source": "Roku"
+          },
+          {
+            "date": "Nov 24",
+            "createdAt": "2026-11-24",
+            "amount": 9.99,
+            "developerRevShare": 7.99,
+            "description": "Roku - Purchase Bundle 10",
             "source": "Roku"
           }
-        ],
-        "staleNote": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only."
+        ]
       },
       "latestSevenDay": {
-        "label": "Roku sales latest seven days (stale: last report Nov 16-Nov 22, 2026)",
-        "range": "Nov 16-Nov 22, 2026",
-        "purchases": 2,
-        "purchaseRevenue": 41.98,
-        "developerRevShare": 33.58,
-        "revenuePerPurchase": 20.99,
-        "status": "stale_preserved_no_fresh_pull",
-        "note": "Roku Sales Activity is a Roku-only source check and overlaps DotStudios device=roku rows; it is not added to DotStudios totals.",
+        "label": "Roku sales, Nov 23-Nov 29, 2026",
+        "range": "Nov 23-Nov 29, 2026",
+        "purchases": 9,
+        "purchaseRevenue": 100.91,
+        "developerRevShare": 80.71,
+        "revenuePerPurchase": 11.21,
+        "status": "fresh",
+        "note": "Roku Sales Activity is a Roku-only source check. DotStudios' roku-device rows show only 1 of these 9 purchases; the 8 $9.99 sales are added to the corrected weekly total because DotStudios is missing them.",
         "payments": [
           {
-            "date": "Nov 18",
-            "createdAt": "2026-11-18",
+            "date": "Nov 29",
+            "createdAt": "2026-11-29",
+            "amount": 39.96,
+            "developerRevShare": 31.96,
+            "description": "Roku - Purchase Bundle 10",
+            "source": "Roku"
+          },
+          {
+            "date": "Nov 28",
+            "createdAt": "2026-11-28",
+            "amount": 9.99,
+            "developerRevShare": 7.99,
+            "description": "Roku - Purchase Bundle 10",
+            "source": "Roku"
+          },
+          {
+            "date": "Nov 27",
+            "createdAt": "2026-11-27",
+            "amount": 9.99,
+            "developerRevShare": 7.99,
+            "description": "Roku - Purchase Bundle 10",
+            "source": "Roku"
+          },
+          {
+            "date": "Nov 26",
+            "createdAt": "2026-11-26",
             "amount": 20.99,
             "developerRevShare": 16.79,
             "description": "Roku - Purchase Bundle 21",
             "source": "Roku"
           },
           {
-            "date": "Nov 16",
-            "createdAt": "2026-11-16",
-            "amount": 20.99,
-            "developerRevShare": 16.79,
-            "description": "Roku - Purchase Bundle 21",
+            "date": "Nov 26",
+            "createdAt": "2026-11-26",
+            "amount": 9.99,
+            "developerRevShare": 7.99,
+            "description": "Roku - Purchase Bundle 10",
+            "source": "Roku"
+          },
+          {
+            "date": "Nov 24",
+            "createdAt": "2026-11-24",
+            "amount": 9.99,
+            "developerRevShare": 7.99,
+            "description": "Roku - Purchase Bundle 10",
             "source": "Roku"
           }
-        ],
-        "staleNote": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only."
+        ]
       },
       "status": "stale_preserved_no_fresh_pull",
       "dailyTrendNote": "Roku daily rows run through Aug 3, 2026, then resume 2026-08-31 from the Roku Sales Activity reports processed Sep 7 and Sep 14, 2026 and run through Sep 13 (Sep 12-13 had no Roku transactions, confirmed against the DotStudios export). Aug 4-30 was not in a processed report and is omitted rather than shown as zero.",
@@ -3390,7 +3514,6 @@ window.DASHBOARD_DATA = {
         "developerRevShare": 50.37,
         "backfilled": true
       },
-      "staleNote": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only.",
       "attemptedPeriod": "Nov 23-Nov 29, 2026"
     },
     "apple": {
@@ -3671,14 +3794,13 @@ window.DASHBOARD_DATA = {
       },
       {
         "source": "Roku",
-        "purchases": 2,
-        "purchaseRevenue": 41.98,
-        "developerRevShare": 33.58,
-        "detail": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only.",
-        "status": "stale_preserved_no_fresh_pull",
-        "period": "Nov 16-Nov 22, 2026",
-        "note": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only.",
-        "staleNote": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only."
+        "purchases": 9,
+        "purchaseRevenue": 100.91,
+        "developerRevShare": 80.71,
+        "detail": "Fresh Roku Sales: Nov 23-Nov 29, 2026, 9 purchases / $100.91 (developer share $80.71): 8 Purchase Bundle 10 at $9.99 (Nov 24, Nov 26, Nov 27, Nov 28 and 4 on Nov 29; treated as the Librarians: The Next Chapter Season 2 Black Friday deal because they match the deal price and Roku sold no $9.99 product earlier in November) and 1 Purchase Bundle 21 at $20.99 (Nov 26), versus 2 / $41.98 in Nov 16-Nov 22, 2026. Source: Roku Sales Activity Report (Transaction Date rows Nov 24-Nov 29), forwarded by Michael Johnson on Dec 1, 2026 and applied Dec 2. DotStudios' export shows only 1 Roku-device purchase / $20.99 (the Bundle 21); the 8 $9.99 Roku sales are missing from DotStudios and are with Michael. One more $9.99 Roku sale on Nov 30 falls outside this week.",
+        "status": "fresh",
+        "period": "Nov 23-Nov 29, 2026",
+        "note": "Fresh Roku Sales: Nov 23-Nov 29, 2026, 9 purchases / $100.91 (developer share $80.71): 8 Purchase Bundle 10 at $9.99 (Nov 24, Nov 26, Nov 27, Nov 28 and 4 on Nov 29; treated as the Librarians: The Next Chapter Season 2 Black Friday deal because they match the deal price and Roku sold no $9.99 product earlier in November) and 1 Purchase Bundle 21 at $20.99 (Nov 26), versus 2 / $41.98 in Nov 16-Nov 22, 2026. Source: Roku Sales Activity Report (Transaction Date rows Nov 24-Nov 29), forwarded by Michael Johnson on Dec 1, 2026 and applied Dec 2. DotStudios' export shows only 1 Roku-device purchase / $20.99 (the Bundle 21); the 8 $9.99 Roku sales are missing from DotStudios and are with Michael. One more $9.99 Roku sale on Nov 30 falls outside this week."
       },
       {
         "rowId": "ytd-visible-platform-sales",
@@ -3692,11 +3814,12 @@ window.DASHBOARD_DATA = {
       },
       {
         "rowId": "current-visible-partial",
-        "source": "Visible platform sales (Roku report not yet received)",
-        "purchases": null,
-        "purchaseRevenue": null,
-        "detail": "Visible platform sales are incomplete this week: Stripe 15 charges / $178.84 and Apple 8 in-app purchases / $210.52 are fresh ($389.36 together), but Roku's Sales Activity Report for Nov 23-Nov 29 had not arrived by the Nov 30 run (last report: Nov 16-Nov 22, 2 / $41.98, stale). No visible total or week-over-week change is shown until Roku arrives. Last week's complete visible total was $148.94 from 6 purchases. DotStudios shows 1 Roku-device purchase / $20.99 as a cross-check. Visible platform sales are never total ElectricNOW sales (Google Play/Android, 11 / $120.89 in DotStudios, is not a visible source). Never add overlapping DotStudios $442.69.",
-        "status": "incomplete_roku_stale"
+        "source": "Visible platform sales (Stripe + Roku + Apple)",
+        "purchases": 32,
+        "purchaseRevenue": 490.27,
+        "detail": "Visible platform sales (Stripe + Roku + Apple): $490.27 from 32 purchases versus $148.94 from 6 in Nov 16-Nov 22 (+229.2%). Stripe web 15 charges / $178.84 (prior 1 / $20.99); Roku 9 / $100.91 (prior 2 / $41.98; Roku report applied Dec 2); Apple 8 / $210.52 (prior 3 / $85.97). All three sources are now fresh, so this week's visible total is complete. Visible platform sales are never total ElectricNOW sales (Google Play/Android, 11 / $120.89 in DotStudios, is not a visible source). Corrected Nov 23-Nov 29 sales total: 41 purchases / $572.56 = DotStudios' 28 / $442.69 plus 13 store sales DotStudios is missing (Apple 5 x $9.99 = $49.95; Roku 8 x $9.99 = $79.92).",
+        "status": "fresh",
+        "period": "Nov 23-Nov 29, 2026"
       }
     ],
     "baselineWindow": {
@@ -5796,11 +5919,11 @@ window.DASHBOARD_DATA = {
         "developerRevShare": 9.99
       }
     ],
-    "note": "Sales sources overlap: DotStudios is the broad TVOD view; Stripe, Roku and Apple are platform checks and are never added to DotStudios. Stripe, DotStudios and Apple are fresh for Nov 23-Nov 29; Roku sales are stale (no Nov 23-Nov 29 report yet), so this week's visible platform total is incomplete and not shown.",
+    "note": "Sales sources overlap: DotStudios is the broad TVOD view; Stripe, Roku and Apple are platform checks. Stripe, Roku, DotStudios and Apple are all fresh for Nov 23-Nov 29 (Roku report applied Dec 2), so visible platform sales are complete at $490.27. The corrected weekly headline adds to DotStudios only the 13 Apple and Roku sales its export is missing (41 / $572.56).",
     "latestSevenDayVisibleSales": {
       "period": "Nov 23-Nov 29, 2026",
       "range": "Nov 23-Nov 29, 2026",
-      "label": "DotStudios current-week TVOD",
+      "label": "Corrected Nov 23-Nov 29 sales (DotStudios plus 13 store sales it is missing)",
       "gross": 442.69,
       "net": 442.69,
       "transactions": 28,
@@ -5809,7 +5932,7 @@ window.DASHBOARD_DATA = {
       "chargeRows": 28,
       "adjustmentRows": 0,
       "adjustments": 0.0,
-      "knownFreshVisibleTransactions": 28,
+      "knownFreshVisibleTransactions": 41,
       "purchaseRevenue": 442.69,
       "source": "DotStudios manual export",
       "status": "fresh_manual",
@@ -5821,7 +5944,22 @@ window.DASHBOARD_DATA = {
       "appleManualSnapshotGross": 210.52,
       "appleManualSnapshotDownloads": 44,
       "appleManualSnapshotPeriod": "Nov 23-Nov 29, 2026",
-      "appleManualSnapshotGeography": "Australia and United States"
+      "appleManualSnapshotGeography": "Australia and United States",
+      "knownFreshVisibleRevenue": 572.56,
+      "headlineNote": "Corrected Nov 23-Nov 29 sales: 41 purchases / $572.56. This is DotStudios' 28 purchases / $442.69 plus 13 store sales that DotStudios' export is missing: 5 Apple Bundle 10 sales ($49.95, App Store Connect) and 8 Roku Bundle 10 sales ($79.92, Roku Sales Activity Report). Only sales absent from DotStudios are added, so nothing is double counted; Stripe ties to DotStudios web rows and is not added. Apple's Australian sales are counted at DotStudios' U.S. prices. The $9.99 Black Friday deal accounts for 33 purchases / $329.67 (DotStudios web 10, Android 10; Apple 5; Roku 8), treated as Black Friday because they match the deal price; DotStudios has not yet confirmed the 13 store sales. Cumulative DotStudios ledger figures are unchanged.",
+      "combinedCorrection": {
+        "dotStudiosPurchases": 28,
+        "dotStudiosRevenue": 442.69,
+        "appleMissingPurchases": 5,
+        "appleMissingRevenue": 49.95,
+        "rokuMissingPurchases": 8,
+        "rokuMissingRevenue": 79.92,
+        "purchases": 41,
+        "revenue": 572.56,
+        "blackFridayPurchases": 33,
+        "blackFridayRevenue": 329.67,
+        "appliedAt": "2026-12-02"
+      }
     },
     "dotStudiosTvod": {
       "period": "Nov 23-Nov 29, 2026",
@@ -6024,58 +6162,87 @@ window.DASHBOARD_DATA = {
       "note": "Fresh Stripe: Nov 23-Nov 29, 2026, 15 successful charges / $178.84 (14 purchases / $170.84: 11 Black Friday Sale at $9.99, 2 Purchase Bundle 20 at $19.98, 1 Season Pass $20.99; plus one $8.00 subscription update on Nov 24), 1 failed $8.00 charge (Nov 28) and $0 refunds, versus 1 / $20.99 in Nov 16-Nov 22, 2026. Ties to DotStudios' 13 web purchases / $160.85 except one $9.99 charge at 6:34 PM PT Nov 29 that DotStudios dates Nov 30 (UTC). Stripe overlaps DotStudios web sales and is never added to DotStudios totals."
     },
     "rokuSalesActivity": {
-      "period": "Nov 16-Nov 22, 2026",
-      "reportPeriod": "Roku Sales Activity report generated November 23, 2026 at 8:25 AM PST; report covers the last 7 weeks, with Nov 16-Nov 22, 2026 rows (by transaction date) summarized here.",
-      "source": "Roku Sales Activity email from bdp_noreply@data.roku.com",
-      "emailDate": "2026-11-23T16:25:00+00:00",
-      "emailId": "AAMkAGZhNDFjNDNhLTYwZDktNDM4OS04OGQyLTc1N2ZlMjI0YjljOABGAAAAAABShmO_Im-FSr39rhn8M5bDBwDvKLV_nde7SYUl0H8b5z1dAAPKm0PlAADvKLV_nde7SYUl0H8b5z1dAAQlRUtrAAA=",
-      "status": "stale_preserved_no_fresh_pull",
-      "transactions": 2,
-      "gross": 41.98,
-      "developerRevenue": 33.58,
+      "period": "Nov 23-Nov 29, 2026",
+      "reportPeriod": "Roku Sales Activity report forwarded by Michael Johnson on Dec 1, 2026 (covers Nov 3-Nov 30); Nov 23-Nov 29 rows by transaction date summarized here.",
+      "source": "Roku Sales Activity Report, forwarded by Michael Johnson",
+      "emailDate": "2026-12-02T00:45:04+00:00",
+      "emailId": "AAMkAGZhNDFjNDNhLTYwZDktNDM4OS04OGQyLTc1N2ZlMjI0YjljOABGAAAAAABShmO_Im-FSr39rhn8M5bDBwC_fCtlQrq5QYDU71YzKgxQAD-2Prc8AADvKLV_nde7SYUl0H8b5z1dAAQr5f-bAAA=",
+      "status": "fresh",
+      "transactions": 9,
+      "gross": 100.91,
+      "developerRevenue": 80.71,
       "daily": [
         {
-          "date": "2026-11-16",
+          "date": "2026-11-24",
+          "product": "Purchase Bundle 10",
+          "transactions": 1,
+          "gross": 9.99,
+          "developerRevenue": 7.99
+        },
+        {
+          "date": "2026-11-26",
+          "product": "Purchase Bundle 10",
+          "transactions": 1,
+          "gross": 9.99,
+          "developerRevenue": 7.99
+        },
+        {
+          "date": "2026-11-26",
           "product": "Purchase Bundle 21",
           "transactions": 1,
           "gross": 20.99,
           "developerRevenue": 16.79
         },
         {
-          "date": "2026-11-18",
-          "product": "Purchase Bundle 21",
+          "date": "2026-11-27",
+          "product": "Purchase Bundle 10",
           "transactions": 1,
-          "gross": 20.99,
-          "developerRevenue": 16.79
+          "gross": 9.99,
+          "developerRevenue": 7.99
+        },
+        {
+          "date": "2026-11-28",
+          "product": "Purchase Bundle 10",
+          "transactions": 1,
+          "gross": 9.99,
+          "developerRevenue": 7.99
+        },
+        {
+          "date": "2026-11-29",
+          "product": "Purchase Bundle 10",
+          "transactions": 4,
+          "gross": 39.96,
+          "developerRevenue": 31.96
         }
       ],
       "priorPeriod": {
-        "period": "Nov 9-Nov 15, 2026",
-        "transactions": 3,
-        "gross": 62.97,
-        "developerRevenue": 50.37
+        "period": "Nov 16-Nov 22, 2026",
+        "transactions": 2,
+        "gross": 41.98,
+        "developerRevenue": 33.58
       },
-      "deltaVsPriorGrossPct": -33.33,
-      "note": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only.",
+      "deltaVsPriorGrossPct": 140.38,
+      "note": "Fresh Roku Sales: Nov 23-Nov 29, 2026, 9 purchases / $100.91 (developer share $80.71): 8 Purchase Bundle 10 at $9.99 (Nov 24, Nov 26, Nov 27, Nov 28 and 4 on Nov 29; treated as the Librarians: The Next Chapter Season 2 Black Friday deal because they match the deal price and Roku sold no $9.99 product earlier in November) and 1 Purchase Bundle 21 at $20.99 (Nov 26), versus 2 / $41.98 in Nov 16-Nov 22, 2026. Source: Roku Sales Activity Report (Transaction Date rows Nov 24-Nov 29), forwarded by Michael Johnson on Dec 1, 2026 and applied Dec 2. DotStudios' export shows only 1 Roku-device purchase / $20.99 (the Bundle 21); the 8 $9.99 Roku sales are missing from DotStudios and are with Michael. One more $9.99 Roku sale on Nov 30 falls outside this week.",
       "trcExclusionNote": "Roku TRC emails are for the separate Roku live-channel surface outside the ElectricNOW app and are excluded from app/platform usage.",
-      "staleNote": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only.",
-      "attemptedPeriod": "Nov 23-Nov 29, 2026",
-      "dataWeek": "Nov 16-Nov 22, 2026"
+      "dataWeek": "Nov 23-Nov 29, 2026"
     },
     "visiblePlatformSalesCurrentWeek": {
       "period": "Nov 23-Nov 29, 2026",
-      "purchaseRevenue": null,
-      "purchases": null,
+      "purchaseRevenue": 490.27,
+      "purchases": 32,
       "stripeGross": 178.84,
-      "rokuGross": null,
+      "rokuGross": 100.91,
       "appleGross": 210.52,
-      "freshSubtotal": 389.36,
       "priorPeriod": "Nov 16-Nov 22, 2026",
       "priorPurchaseRevenue": 148.94,
       "priorPurchases": 6,
-      "label": "Visible platform sales (Stripe + Roku + Apple; Roku report not yet received)",
-      "status": "incomplete_roku_stale",
-      "note": "Visible platform sales are incomplete this week: Stripe 15 charges / $178.84 and Apple 8 in-app purchases / $210.52 are fresh ($389.36 together), but Roku's Sales Activity Report for Nov 23-Nov 29 had not arrived by the Nov 30 run (last report: Nov 16-Nov 22, 2 / $41.98, stale). No visible total or week-over-week change is shown until Roku arrives. Last week's complete visible total was $148.94 from 6 purchases. DotStudios shows 1 Roku-device purchase / $20.99 as a cross-check. Visible platform sales are never total ElectricNOW sales (Google Play/Android, 11 / $120.89 in DotStudios, is not a visible source). Never add overlapping DotStudios $442.69."
+      "label": "Visible platform sales (Stripe + Roku + Apple; not total ElectricNOW sales)",
+      "status": "fresh",
+      "note": "Visible platform sales (Stripe + Roku + Apple): $490.27 from 32 purchases versus $148.94 from 6 in Nov 16-Nov 22 (+229.2%). Stripe web 15 charges / $178.84 (prior 1 / $20.99); Roku 9 / $100.91 (prior 2 / $41.98; Roku report applied Dec 2); Apple 8 / $210.52 (prior 3 / $85.97). All three sources are now fresh, so this week's visible total is complete. Visible platform sales are never total ElectricNOW sales (Google Play/Android, 11 / $120.89 in DotStudios, is not a visible source). Corrected Nov 23-Nov 29 sales total: 41 purchases / $572.56 = DotStudios' 28 / $442.69 plus 13 store sales DotStudios is missing (Apple 5 x $9.99 = $49.95; Roku 8 x $9.99 = $79.92).",
+      "deltaPct": 229.17282127031018,
+      "priorStripeGross": 20.99,
+      "priorRokuGross": 41.98,
+      "priorAppleGross": 85.97
     },
     "recentPaymentsNote": "Fresh Stripe: Nov 23-Nov 29, 2026, 15 successful charges / $178.84 (14 purchases / $170.84: 11 Black Friday Sale at $9.99, 2 Purchase Bundle 20 at $19.98, 1 Season Pass $20.99; plus one $8.00 subscription update on Nov 24), 1 failed $8.00 charge (Nov 28) and $0 refunds, versus 1 / $20.99 in Nov 16-Nov 22, 2026. Ties to DotStudios' 13 web purchases / $160.85 except one $9.99 charge at 6:34 PM PT Nov 29 that DotStudios dates Nov 30 (UTC). Stripe overlaps DotStudios web sales and is never added to DotStudios totals.",
     "visiblePlatformSalesPriorWeek": {
@@ -6091,7 +6258,7 @@ window.DASHBOARD_DATA = {
       "purchases": 6
     },
     "dailyTrendNote": "Stripe successful charges by day (after refunds, before Stripe fees), rebuilt from the Nov 30 charge list through Nov 29; zero days are real zero-charge days.",
-    "staleNote": "Roku sales are stale (last successful Nov 16-Nov 22 report preserved); Stripe, DotStudios and Apple are fresh."
+    "staleNote": null
   },
   "contentUsage": {
     "period": "Nov 23-Nov 29, 2026",
@@ -13562,13 +13729,12 @@ window.DASHBOARD_DATA = {
       "stagedAt": "2026-11-30T14:51:16.727242+00:00"
     },
     "rokuSales": {
-      "gross": 41.98,
-      "transactions": 2,
-      "developerRevShare": 33.58,
-      "period": "Nov 16-Nov 22, 2026",
-      "attemptedPeriod": "Nov 23-Nov 29, 2026",
-      "status": "stale_preserved_no_fresh_pull",
-      "staleNote": "No Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run; last report preserved."
+      "gross": 100.91,
+      "transactions": 9,
+      "developerRevShare": 80.71,
+      "period": "Nov 23-Nov 29, 2026",
+      "status": "fresh",
+      "source": "Roku Sales Activity Report forwarded by Michael Johnson, Dec 1, 2026 (applied Dec 2)"
     },
     "rokuAppEngagement": {
       "newInstalls": 116,
@@ -13598,7 +13764,7 @@ window.DASHBOARD_DATA = {
   "plainEnglishSummary": {
     "period": "Nov 23-Nov 29, 2026",
     "comparisonPeriod": "Nov 16-Nov 22, 2026",
-    "overview": "This week's most positive signal is a Black Friday sales jump with growing viewing: DotStudios TVOD sales rose to 28 purchases / $442.69 from 7 / $169.93 (+160.5%), led by 20 Black Friday Sale purchases of The Librarians; Stripe web charges rose to 15 / $178.84 from 1 / $20.99, and Apple in-app sales rose to $210.52 from $85.97. Platform users rose 12.4% to 2,468, new users 25.6%, engaged hours 24.1% to 4,768, on-demand viewers 37.0% to 692, and video-complete users 42.9%; DotStudios app installs rose to 593 (+8.6%) and in-app ad fill improved to 91.1% from 87.2%. Also up: new users rose 25.6% to 667; live channel viewers rose 10.3% to 386; video-complete users rose 42.9% to 243; Roku daily viewers rose 5.4% to 196; Roku installs rose 0.9% to 116; DotStudios video views rose 17.1% to 10,544. Caveats: on-demand start events fell 12.2% even as more people started videos; Roku uninstalls (117) slightly exceeded installs (116); Apple free downloads fell 8.3%. Roku sales are stale (no Nov 23-Nov 29 Sales Activity Report yet), so this week's visible platform sales total is not shown; Roku App Engagement is the latest available Nov 21-Nov 27 window; Ionic and Meta are stale; Google Ads delivered nothing for a seventh week. Five Apple Bundle 10 sales have no DotStudios match and are with Michael.",
+    "overview": "This week's most positive signal is a Black Friday sales jump with growing viewing: corrected Nov 23-Nov 29 sales reached 41 purchases / $572.56 (DotStudios 28 / $442.69, up from 7 / $169.93, plus 13 Apple and Roku sales DotStudios is missing), led by 33 Black Friday $9.99 purchases of The Librarians: The Next Chapter Season 2; Stripe web charges rose to 15 / $178.84 from 1 / $20.99, and Apple in-app sales rose to $210.52 from $85.97. Platform users rose 12.4% to 2,468, new users 25.6%, engaged hours 24.1% to 4,768, on-demand viewers 37.0% to 692, and video-complete users 42.9%; DotStudios app installs rose to 593 (+8.6%) and in-app ad fill improved to 91.1% from 87.2%. Also up: new users rose 25.6% to 667; live channel viewers rose 10.3% to 386; video-complete users rose 42.9% to 243; Roku daily viewers rose 5.4% to 196; Roku installs rose 0.9% to 116; DotStudios video views rose 17.1% to 10,544. Caveats: on-demand start events fell 12.2% even as more people started videos; Roku uninstalls (117) slightly exceeded installs (116); Apple free downloads fell 8.3%. Roku sales are now in (9 / $100.91, applied Dec 2), so visible platform sales are complete at $490.27; Roku App Engagement is the latest available Nov 21-Nov 27 window; Ionic and Meta are stale; Google Ads delivered nothing for a seventh week. Five Apple and eight Roku $9.99 sales have no DotStudios match and are with Michael.",
     "bullets": [
       "Internal GA4 pull, property 497892271: 2,468 platform users, 6,235 sessions, 4,768.3 engaged hours (+24.1%); engagement rate 83.70% versus 82.02% prior. By platform: web 1,406 users / 3,559 sessions, iOS 680 / 1,411, Android 559 / 1,367 (platform users overlap; do not add). The re-pulled prior week (2,196 users, 5,629 sessions) is within 1% of what was published on Nov 23 (2,193 users, 5,651 sessions), so no revision above 5% needs disclosure. Landing-page traffic is excluded from the headline and counts as acquisition only.",
       "Viewing: 918 video-start users versus 758; on-demand viewers 692 versus 505 (7,128 starts versus 6,355); live channel viewers 386 versus 350; live play events 4,923 versus 3,961; video-complete users 243 versus 170. Groups overlap; do not add. Live/FAST channels on the live_channels.json roster (including detected channels pending team confirmation) are excluded from on-demand lists; no new live channel names were detected this week.",
@@ -13607,9 +13773,9 @@ window.DASHBOARD_DATA = {
       "Week context: the Black Friday sale ran from Nov 24 (The Librarians: The Next Chapter Season 2 discounted to $9.99), Thanksgiving fell on Nov 26, and Michael Johnson reported the iOS price-tier issue resolved on Nov 24. DotStudios delivered the ElectricNOW app to VIZIO on Nov 24 with only two FAST channels; its effect is not yet measurable. The sale likely drove much of this week's purchase jump.",
       "DotStudios TVOD: 28 purchases / $442.69 net from 25 buyers versus 7 / $169.93 in Nov 16-Nov 22 (+300.0% purchases, +160.5% dollars); 28 charge rows, no adjustments. Black Friday: 20 Black Friday Sale purchases at $9.99 (web 10, Android 10). By device: web 13 / $160.85, Android 11 / $120.89, Apple 3 / $139.96, Roku 1 / $20.99. By title: The Librarians 22 / $240.77, The Ark 4 / $81.94, Leverage 1 / $89.99, Almost Paradise 1 / $29.99. Stripe (14 purchases / $170.84 plus one $8.00 subscription update) ties to the 13 web rows / $160.85 except one $9.99 charge at 6:34 PM PT Nov 29, which DotStudios dates Nov 30 (UTC). Apple only partly ties (see Apple note).",
       "Fresh Apple App Store Connect, Nov 23-Nov 29 (Apple's 7-day window matches the dashboard week): 52 units (+2.0% versus Apple's prior 7 days): 44 free downloads (-8.3%), 8 in-app purchases (+166.7%). In-app sales $210.52 (+145%): Australia $140.59 (Purchase Bundle 90 $105.44, Bundle 30 $35.14) and United States $69.94 (Bundle 10 5 x $9.99 = $49.95, Bundle 20 $19.99). Partial tie to DotStudios' 3 apple-device purchases / $139.96: the Australian Bundle 90/30 pair is DotStudios' $89.99 + $29.99 at Apple's AU store price, and Bundle 20 ties; Apple's 5 US Bundle 10 sales ($49.95, likely Black Friday $9.99 Librarians: The Next Chapter S2) have no DotStudios apple rows and were flagged to Michael Nov 30. Apple is never added to DotStudios. Daily Apple values were not provided, and Apple's separate transaction count is not reported (8 in-app units are shown).",
-      "Visible platform sales are incomplete this week: Stripe 15 charges / $178.84 and Apple 8 in-app purchases / $210.52 are fresh ($389.36 together), but Roku's Sales Activity Report for Nov 23-Nov 29 had not arrived by the Nov 30 run (last report: Nov 16-Nov 22, 2 / $41.98, stale). No visible total or week-over-week change is shown until Roku arrives. Last week's complete visible total was $148.94 from 6 purchases. DotStudios shows 1 Roku-device purchase / $20.99 as a cross-check. Visible platform sales are never total ElectricNOW sales (Google Play/Android, 11 / $120.89 in DotStudios, is not a visible source). Never add overlapping DotStudios $442.69.",
+      "Visible platform sales (Stripe + Roku + Apple): $490.27 from 32 purchases versus $148.94 from 6 in Nov 16-Nov 22 (+229.2%). Stripe web 15 charges / $178.84 (prior 1 / $20.99); Roku 9 / $100.91 (prior 2 / $41.98; Roku report applied Dec 2); Apple 8 / $210.52 (prior 3 / $85.97). All three sources are now fresh, so this week's visible total is complete. Visible platform sales are never total ElectricNOW sales (Google Play/Android, 11 / $120.89 in DotStudios, is not a visible source). Corrected Nov 23-Nov 29 sales total: 41 purchases / $572.56 = DotStudios' 28 / $442.69 plus 13 store sales DotStudios is missing (Apple 5 x $9.99 = $49.95; Roku 8 x $9.99 = $79.92).",
       "DotStudios app installs 593 versus 546 (+8.6%; web 386, iOS 101, Android 106); DotStudios video views 10,544 versus 9,008 (+17.1%); in-app ad impressions 14,560 on 15,984 requests (fill 91.1% versus 87.2% on 21,944 requests the week before). In-app ad impressions are ad-server delivery inside the app, not paid-campaign impressions, and are not revenue. The DotStudios video-views export dates most views to Nov 29, so its daily split is not reliable; the weekly total is used.",
-      "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only.",
+      "Fresh Roku Sales: Nov 23-Nov 29, 2026, 9 purchases / $100.91 (developer share $80.71): 8 Purchase Bundle 10 at $9.99 (Nov 24, Nov 26, Nov 27, Nov 28 and 4 on Nov 29; treated as the Librarians: The Next Chapter Season 2 Black Friday deal because they match the deal price and Roku sold no $9.99 product earlier in November) and 1 Purchase Bundle 21 at $20.99 (Nov 26), versus 2 / $41.98 in Nov 16-Nov 22, 2026. Source: Roku Sales Activity Report (Transaction Date rows Nov 24-Nov 29), forwarded by Michael Johnson on Dec 1, 2026 and applied Dec 2. DotStudios' export shows only 1 Roku-device purchase / $20.99 (the Bundle 21); the 8 $9.99 Roku sales are missing from DotStudios and are with Michael. One more $9.99 Roku sale on Nov 30 falls outside this week.",
       "Roku App Engagement (latest available, stale offset window): Nov 21-Nov 27 (Sat-Fri, from the Nov 29 report; two days behind the dashboard week; no Nov 30 report had arrived), 2,040 hours, 196 average daily viewers, 89.22 minutes/viewer, 116 installs / 117 uninstalls (same-offset prior Nov 14-Nov 20: 1,738 hours, 186 viewers, 80.14 min, 115 installs / 86 uninstalls). For reference, the exact prior dashboard week Nov 16-Nov 22 (Nov 24 report) was 1,844 hours, 189 viewers, 83.74 min. Separate from GA4; TRC off-app excluded.",
       "Fresh Stripe: Nov 23-Nov 29, 2026, 15 successful charges / $178.84 (14 purchases / $170.84: 11 Black Friday Sale at $9.99, 2 Purchase Bundle 20 at $19.98, 1 Season Pass $20.99; plus one $8.00 subscription update on Nov 24), 1 failed $8.00 charge (Nov 28) and $0 refunds, versus 1 / $20.99 in Nov 16-Nov 22, 2026. Ties to DotStudios' 13 web purchases / $160.85 except one $9.99 charge at 6:34 PM PT Nov 29 that DotStudios dates Nov 30 (UTC). Stripe overlaps DotStudios web sales and is never added to DotStudios totals.",
       "STALE manual: no weekly 'Ionic Ad Revenue' email (Mon-Sun Ionic180DayReport CSV) covering any week after Nov 1 had arrived from Michael Johnson by the Nov 30 run (latest is 'Ionic Ad Revenue 11012026', received Nov 1). Michael's Nov 30 'Elemental/Ionic Month over Month Ad-Revenue Performance' spreadsheet is a monthly summary, not a Mon-Sun weekly export, so it is not used for this card. The last full Mon-Sun week (Oct 26-Nov 1) is preserved, not zeroed: $121.05 gross ad-partner revenue, 38,057 impressions, $3.18 per 1,000 impressions, its best week since Jul 6-12 but still only about 22% of the June-early July average of $555.50 per week. Ionic is gross ad-partner revenue (not net and not ROAS); its impressions are counted separately from DotStudios in-app impressions and are never added to them.",
@@ -17368,12 +17534,12 @@ window.DASHBOARD_DATA = {
       "sourceDetail": "Fresh Stripe: Nov 23-Nov 29, 2026, 15 successful charges / $178.84 (14 purchases / $170.84: 11 Black Friday Sale at $9.99, 2 Purchase Bundle 20 at $19.98, 1 Season Pass $20.99; plus one $8.00 subscription update on Nov 24), 1 failed $8.00 charge (Nov 28) and $0 refunds, versus 1 / $20.99 in Nov 16-Nov 22, 2026. Ties to DotStudios' 13 web purchases / $160.85 except one $9.99 charge at 6:34 PM PT Nov 29 that DotStudios dates Nov 30 (UTC). Stripe overlaps DotStudios web sales and is never added to DotStudios totals."
     },
     "rokuSales": {
-      "status": "stale_preserved_no_fresh_pull",
-      "period": "Nov 16-Nov 22, 2026",
+      "status": "fresh",
+      "period": "Nov 23-Nov 29, 2026",
       "source": "Roku Sales Activity email",
-      "note": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only.",
-      "staleNote": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only.",
-      "attemptedPeriod": "Nov 23-Nov 29, 2026"
+      "note": "Fresh Roku Sales: Nov 23-Nov 29, 2026, 9 purchases / $100.91 (developer share $80.71): 8 Purchase Bundle 10 at $9.99 (Nov 24, Nov 26, Nov 27, Nov 28 and 4 on Nov 29; treated as the Librarians: The Next Chapter Season 2 Black Friday deal because they match the deal price and Roku sold no $9.99 product earlier in November) and 1 Purchase Bundle 21 at $20.99 (Nov 26), versus 2 / $41.98 in Nov 16-Nov 22, 2026. Source: Roku Sales Activity Report (Transaction Date rows Nov 24-Nov 29), forwarded by Michael Johnson on Dec 1, 2026 and applied Dec 2. DotStudios' export shows only 1 Roku-device purchase / $20.99 (the Bundle 21); the 8 $9.99 Roku sales are missing from DotStudios and are with Michael. One more $9.99 Roku sale on Nov 30 falls outside this week.",
+      "transactions": 9,
+      "gross": 100.91
     },
     "rokuAppEngagement": {
       "status": "stale_offset_window_latest_available",
@@ -17429,11 +17595,11 @@ window.DASHBOARD_DATA = {
   },
   "refreshAuditNotes": [
     "Run 31 scheduled refresh for Nov 23-Nov 29, 2026 (prior Nov 16-Nov 22, 2026), November 30, 2026.",
-    "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only. Roku App Engagement (latest available, stale offset window): Nov 21-Nov 27 (Sat-Fri, from the Nov 29 report; two days behind the dashboard week; no Nov 30 report had arrived), 2,040 hours, 196 average daily viewers, 89.22 minutes/viewer, 116 installs / 117 uninstalls (same-offset prior Nov 14-Nov 20: 1,738 hours, 186 viewers, 80.14 min, 115 installs / 86 uninstalls). For reference, the exact prior dashboard week Nov 16-Nov 22 (Nov 24 report) was 1,844 hours, 189 viewers, 83.74 min. Separate from GA4; TRC off-app excluded.",
+    "Fresh Roku Sales: Nov 23-Nov 29, 2026, 9 purchases / $100.91 (developer share $80.71): 8 Purchase Bundle 10 at $9.99 (Nov 24, Nov 26, Nov 27, Nov 28 and 4 on Nov 29; treated as the Librarians: The Next Chapter Season 2 Black Friday deal because they match the deal price and Roku sold no $9.99 product earlier in November) and 1 Purchase Bundle 21 at $20.99 (Nov 26), versus 2 / $41.98 in Nov 16-Nov 22, 2026. Source: Roku Sales Activity Report (Transaction Date rows Nov 24-Nov 29), forwarded by Michael Johnson on Dec 1, 2026 and applied Dec 2. DotStudios' export shows only 1 Roku-device purchase / $20.99 (the Bundle 21); the 8 $9.99 Roku sales are missing from DotStudios and are with Michael. One more $9.99 Roku sale on Nov 30 falls outside this week. Roku App Engagement (latest available, stale offset window): Nov 21-Nov 27 (Sat-Fri, from the Nov 29 report; two days behind the dashboard week; no Nov 30 report had arrived), 2,040 hours, 196 average daily viewers, 89.22 minutes/viewer, 116 installs / 117 uninstalls (same-offset prior Nov 14-Nov 20: 1,738 hours, 186 viewers, 80.14 min, 115 installs / 86 uninstalls). For reference, the exact prior dashboard week Nov 16-Nov 22 (Nov 24 report) was 1,844 hours, 189 viewers, 83.74 min. Separate from GA4; TRC off-app excluded.",
     "Fresh Stripe: Nov 23-Nov 29, 2026, 15 successful charges / $178.84 (14 purchases / $170.84: 11 Black Friday Sale at $9.99, 2 Purchase Bundle 20 at $19.98, 1 Season Pass $20.99; plus one $8.00 subscription update on Nov 24), 1 failed $8.00 charge (Nov 28) and $0 refunds, versus 1 / $20.99 in Nov 16-Nov 22, 2026. Ties to DotStudios' 13 web purchases / $160.85 except one $9.99 charge at 6:34 PM PT Nov 29 that DotStudios dates Nov 30 (UTC). Stripe overlaps DotStudios web sales and is never added to DotStudios totals.",
     "DotStudios TVOD: 28 purchases / $442.69 net from 25 buyers versus 7 / $169.93 in Nov 16-Nov 22 (+300.0% purchases, +160.5% dollars); 28 charge rows, no adjustments. Black Friday: 20 Black Friday Sale purchases at $9.99 (web 10, Android 10). By device: web 13 / $160.85, Android 11 / $120.89, Apple 3 / $139.96, Roku 1 / $20.99. By title: The Librarians 22 / $240.77, The Ark 4 / $81.94, Leverage 1 / $89.99, Almost Paradise 1 / $29.99. Stripe (14 purchases / $170.84 plus one $8.00 subscription update) ties to the 13 web rows / $160.85 except one $9.99 charge at 6:34 PM PT Nov 29, which DotStudios dates Nov 30 (UTC). Apple only partly ties (see Apple note).",
     "Fresh Apple App Store Connect, Nov 23-Nov 29 (Apple's 7-day window matches the dashboard week): 52 units (+2.0% versus Apple's prior 7 days): 44 free downloads (-8.3%), 8 in-app purchases (+166.7%). In-app sales $210.52 (+145%): Australia $140.59 (Purchase Bundle 90 $105.44, Bundle 30 $35.14) and United States $69.94 (Bundle 10 5 x $9.99 = $49.95, Bundle 20 $19.99). Partial tie to DotStudios' 3 apple-device purchases / $139.96: the Australian Bundle 90/30 pair is DotStudios' $89.99 + $29.99 at Apple's AU store price, and Bundle 20 ties; Apple's 5 US Bundle 10 sales ($49.95, likely Black Friday $9.99 Librarians: The Next Chapter S2) have no DotStudios apple rows and were flagged to Michael Nov 30. Apple is never added to DotStudios. Daily Apple values were not provided, and Apple's separate transaction count is not reported (8 in-app units are shown).",
-    "Visible platform sales are incomplete this week: Stripe 15 charges / $178.84 and Apple 8 in-app purchases / $210.52 are fresh ($389.36 together), but Roku's Sales Activity Report for Nov 23-Nov 29 had not arrived by the Nov 30 run (last report: Nov 16-Nov 22, 2 / $41.98, stale). No visible total or week-over-week change is shown until Roku arrives. Last week's complete visible total was $148.94 from 6 purchases. DotStudios shows 1 Roku-device purchase / $20.99 as a cross-check. Visible platform sales are never total ElectricNOW sales (Google Play/Android, 11 / $120.89 in DotStudios, is not a visible source). Never add overlapping DotStudios $442.69.",
+    "Visible platform sales (Stripe + Roku + Apple): $490.27 from 32 purchases versus $148.94 from 6 in Nov 16-Nov 22 (+229.2%). Stripe web 15 charges / $178.84 (prior 1 / $20.99); Roku 9 / $100.91 (prior 2 / $41.98; Roku report applied Dec 2); Apple 8 / $210.52 (prior 3 / $85.97). All three sources are now fresh, so this week's visible total is complete. Visible platform sales are never total ElectricNOW sales (Google Play/Android, 11 / $120.89 in DotStudios, is not a visible source). Corrected Nov 23-Nov 29 sales total: 41 purchases / $572.56 = DotStudios' 28 / $442.69 plus 13 store sales DotStudios is missing (Apple 5 x $9.99 = $49.95; Roku 8 x $9.99 = $79.92).",
     "Week context: the Black Friday sale ran from Nov 24 (The Librarians: The Next Chapter Season 2 discounted to $9.99), Thanksgiving fell on Nov 26, and Michael Johnson reported the iOS price-tier issue resolved on Nov 24. DotStudios delivered the ElectricNOW app to VIZIO on Nov 24 with only two FAST channels; its effect is not yet measurable. The sale likely drove much of this week's purchase jump.",
     "Fresh partial YouTube: Nov 23 through Nov 28, 6 available days; matched against Nov 16 through Nov 21. Not added to app sales or in-app ad delivery.",
     "STALE quantitative Meta data: latest measured flight remains Aug 4-Aug 26, 2026. Nov 30 Outlook search found no newer Meta-only report from Nathan (nothing from him since Nov 15, and none of it a Meta-only performance report). Blended Google+Meta reports are not used. Last verified Meta figures are preserved as historical context, not current-week delivery.",
@@ -17444,7 +17610,7 @@ window.DASHBOARD_DATA = {
   "connectorStatus": {
     "GA4": "Fresh property 497892271 for Nov 23-Nov 29, 2026",
     "Stripe": "Fresh Stripe: Nov 23-Nov 29, 2026, 15 successful charges / $178.84 (14 purchases / $170.84: 11 Black Friday Sale at $9.99, 2 Purchase Bundle 20 at $19.98, 1 Season Pass $20.99; plus one $8.00 subscription update on Nov 24), 1 failed $8.00 charge (Nov 28) and $0 refunds, versus 1 / $20.99 in Nov 16-Nov 22, 2026. Ties to DotStudios' 13 web purchases / $160.85 except one $9.99 charge at 6:34 PM PT Nov 29 that DotStudios dates Nov 30 (UTC). Stripe overlaps DotStudios web sales and is never added to DotStudios totals.",
-    "Outlook/Roku emails": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only. Roku App Engagement (latest available, stale offset window): Nov 21-Nov 27 (Sat-Fri, from the Nov 29 report; two days behind the dashboard week; no Nov 30 report had arrived), 2,040 hours, 196 average daily viewers, 89.22 minutes/viewer, 116 installs / 117 uninstalls (same-offset prior Nov 14-Nov 20: 1,738 hours, 186 viewers, 80.14 min, 115 installs / 86 uninstalls). For reference, the exact prior dashboard week Nov 16-Nov 22 (Nov 24 report) was 1,844 hours, 189 viewers, 83.74 min. Separate from GA4; TRC off-app excluded.",
+    "Outlook/Roku emails": "Fresh Roku Sales: Nov 23-Nov 29, 2026, 9 purchases / $100.91 (developer share $80.71): 8 Purchase Bundle 10 at $9.99 (Nov 24, Nov 26, Nov 27, Nov 28 and 4 on Nov 29; treated as the Librarians: The Next Chapter Season 2 Black Friday deal because they match the deal price and Roku sold no $9.99 product earlier in November) and 1 Purchase Bundle 21 at $20.99 (Nov 26), versus 2 / $41.98 in Nov 16-Nov 22, 2026. Source: Roku Sales Activity Report (Transaction Date rows Nov 24-Nov 29), forwarded by Michael Johnson on Dec 1, 2026 and applied Dec 2. DotStudios' export shows only 1 Roku-device purchase / $20.99 (the Bundle 21); the 8 $9.99 Roku sales are missing from DotStudios and are with Michael. One more $9.99 Roku sale on Nov 30 falls outside this week. Roku App Engagement (latest available, stale offset window): Nov 21-Nov 27 (Sat-Fri, from the Nov 29 report; two days behind the dashboard week; no Nov 30 report had arrived), 2,040 hours, 196 average daily viewers, 89.22 minutes/viewer, 116 installs / 117 uninstalls (same-offset prior Nov 14-Nov 20: 1,738 hours, 186 viewers, 80.14 min, 115 installs / 86 uninstalls). For reference, the exact prior dashboard week Nov 16-Nov 22 (Nov 24 report) was 1,844 hours, 189 viewers, 83.74 min. Separate from GA4; TRC off-app excluded.",
     "Google Ads": "Fresh Google Ads, account 4342267711, Nov 23-Nov 29, 2026: 0 paid-campaign impressions, 0 clicks, $0 spend, 0 conversions (prior week Nov 16-Nov 22 also zero; seventh straight zero-delivery week). 122 campaigns: 1 enabled (PCSM - ElectricNow App Promotion - Android) with no reported delivery; the rest paused or removed. The Nov 30 pull succeeded on the first try. Zero is a real reported value, not missing data.",
     "Meta Ads": "STALE quantitative Meta data: latest measured flight remains Aug 4-Aug 26, 2026. Nov 30 Outlook search found no newer Meta-only report from Nathan (nothing from him since Nov 15, and none of it a Meta-only performance report). Blended Google+Meta reports are not used. Last verified Meta figures are preserved as historical context, not current-week delivery.",
     "YouTube": "CONNECTED; status fresh_partial."
@@ -17498,17 +17664,18 @@ window.DASHBOARD_DATA = {
   },
   "updateNotes": [
     "Run 31 scheduled refresh for Nov 23-Nov 29, 2026 (prior Nov 16-Nov 22, 2026), November 30, 2026.",
-    "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only. Roku App Engagement (latest available, stale offset window): Nov 21-Nov 27 (Sat-Fri, from the Nov 29 report; two days behind the dashboard week; no Nov 30 report had arrived), 2,040 hours, 196 average daily viewers, 89.22 minutes/viewer, 116 installs / 117 uninstalls (same-offset prior Nov 14-Nov 20: 1,738 hours, 186 viewers, 80.14 min, 115 installs / 86 uninstalls). For reference, the exact prior dashboard week Nov 16-Nov 22 (Nov 24 report) was 1,844 hours, 189 viewers, 83.74 min. Separate from GA4; TRC off-app excluded.",
+    "Fresh Roku Sales: Nov 23-Nov 29, 2026, 9 purchases / $100.91 (developer share $80.71): 8 Purchase Bundle 10 at $9.99 (Nov 24, Nov 26, Nov 27, Nov 28 and 4 on Nov 29; treated as the Librarians: The Next Chapter Season 2 Black Friday deal because they match the deal price and Roku sold no $9.99 product earlier in November) and 1 Purchase Bundle 21 at $20.99 (Nov 26), versus 2 / $41.98 in Nov 16-Nov 22, 2026. Source: Roku Sales Activity Report (Transaction Date rows Nov 24-Nov 29), forwarded by Michael Johnson on Dec 1, 2026 and applied Dec 2. DotStudios' export shows only 1 Roku-device purchase / $20.99 (the Bundle 21); the 8 $9.99 Roku sales are missing from DotStudios and are with Michael. One more $9.99 Roku sale on Nov 30 falls outside this week. Roku App Engagement (latest available, stale offset window): Nov 21-Nov 27 (Sat-Fri, from the Nov 29 report; two days behind the dashboard week; no Nov 30 report had arrived), 2,040 hours, 196 average daily viewers, 89.22 minutes/viewer, 116 installs / 117 uninstalls (same-offset prior Nov 14-Nov 20: 1,738 hours, 186 viewers, 80.14 min, 115 installs / 86 uninstalls). For reference, the exact prior dashboard week Nov 16-Nov 22 (Nov 24 report) was 1,844 hours, 189 viewers, 83.74 min. Separate from GA4; TRC off-app excluded.",
     "Fresh Stripe: Nov 23-Nov 29, 2026, 15 successful charges / $178.84 (14 purchases / $170.84: 11 Black Friday Sale at $9.99, 2 Purchase Bundle 20 at $19.98, 1 Season Pass $20.99; plus one $8.00 subscription update on Nov 24), 1 failed $8.00 charge (Nov 28) and $0 refunds, versus 1 / $20.99 in Nov 16-Nov 22, 2026. Ties to DotStudios' 13 web purchases / $160.85 except one $9.99 charge at 6:34 PM PT Nov 29 that DotStudios dates Nov 30 (UTC). Stripe overlaps DotStudios web sales and is never added to DotStudios totals.",
     "DotStudios TVOD: 28 purchases / $442.69 net from 25 buyers versus 7 / $169.93 in Nov 16-Nov 22 (+300.0% purchases, +160.5% dollars); 28 charge rows, no adjustments. Black Friday: 20 Black Friday Sale purchases at $9.99 (web 10, Android 10). By device: web 13 / $160.85, Android 11 / $120.89, Apple 3 / $139.96, Roku 1 / $20.99. By title: The Librarians 22 / $240.77, The Ark 4 / $81.94, Leverage 1 / $89.99, Almost Paradise 1 / $29.99. Stripe (14 purchases / $170.84 plus one $8.00 subscription update) ties to the 13 web rows / $160.85 except one $9.99 charge at 6:34 PM PT Nov 29, which DotStudios dates Nov 30 (UTC). Apple only partly ties (see Apple note).",
     "Fresh Apple App Store Connect, Nov 23-Nov 29 (Apple's 7-day window matches the dashboard week): 52 units (+2.0% versus Apple's prior 7 days): 44 free downloads (-8.3%), 8 in-app purchases (+166.7%). In-app sales $210.52 (+145%): Australia $140.59 (Purchase Bundle 90 $105.44, Bundle 30 $35.14) and United States $69.94 (Bundle 10 5 x $9.99 = $49.95, Bundle 20 $19.99). Partial tie to DotStudios' 3 apple-device purchases / $139.96: the Australian Bundle 90/30 pair is DotStudios' $89.99 + $29.99 at Apple's AU store price, and Bundle 20 ties; Apple's 5 US Bundle 10 sales ($49.95, likely Black Friday $9.99 Librarians: The Next Chapter S2) have no DotStudios apple rows and were flagged to Michael Nov 30. Apple is never added to DotStudios. Daily Apple values were not provided, and Apple's separate transaction count is not reported (8 in-app units are shown).",
-    "Visible platform sales are incomplete this week: Stripe 15 charges / $178.84 and Apple 8 in-app purchases / $210.52 are fresh ($389.36 together), but Roku's Sales Activity Report for Nov 23-Nov 29 had not arrived by the Nov 30 run (last report: Nov 16-Nov 22, 2 / $41.98, stale). No visible total or week-over-week change is shown until Roku arrives. Last week's complete visible total was $148.94 from 6 purchases. DotStudios shows 1 Roku-device purchase / $20.99 as a cross-check. Visible platform sales are never total ElectricNOW sales (Google Play/Android, 11 / $120.89 in DotStudios, is not a visible source). Never add overlapping DotStudios $442.69.",
+    "Visible platform sales (Stripe + Roku + Apple): $490.27 from 32 purchases versus $148.94 from 6 in Nov 16-Nov 22 (+229.2%). Stripe web 15 charges / $178.84 (prior 1 / $20.99); Roku 9 / $100.91 (prior 2 / $41.98; Roku report applied Dec 2); Apple 8 / $210.52 (prior 3 / $85.97). All three sources are now fresh, so this week's visible total is complete. Visible platform sales are never total ElectricNOW sales (Google Play/Android, 11 / $120.89 in DotStudios, is not a visible source). Corrected Nov 23-Nov 29 sales total: 41 purchases / $572.56 = DotStudios' 28 / $442.69 plus 13 store sales DotStudios is missing (Apple 5 x $9.99 = $49.95; Roku 8 x $9.99 = $79.92).",
     "Week context: the Black Friday sale ran from Nov 24 (The Librarians: The Next Chapter Season 2 discounted to $9.99), Thanksgiving fell on Nov 26, and Michael Johnson reported the iOS price-tier issue resolved on Nov 24. DotStudios delivered the ElectricNOW app to VIZIO on Nov 24 with only two FAST channels; its effect is not yet measurable. The sale likely drove much of this week's purchase jump.",
     "Fresh partial YouTube: Nov 23 through Nov 28, 6 available days; matched against Nov 16 through Nov 21. Not added to app sales or in-app ad delivery.",
     "STALE quantitative Meta data: latest measured flight remains Aug 4-Aug 26, 2026. Nov 30 Outlook search found no newer Meta-only report from Nathan (nothing from him since Nov 15, and none of it a Meta-only performance report). Blended Google+Meta reports are not used. Last verified Meta figures are preserved as historical context, not current-week delivery.",
     "STALE manual: no weekly 'Ionic Ad Revenue' email (Mon-Sun Ionic180DayReport CSV) covering any week after Nov 1 had arrived from Michael Johnson by the Nov 30 run (latest is 'Ionic Ad Revenue 11012026', received Nov 1). Michael's Nov 30 'Elemental/Ionic Month over Month Ad-Revenue Performance' spreadsheet is a monthly summary, not a Mon-Sun weekly export, so it is not used for this card. The last full Mon-Sun week (Oct 26-Nov 1) is preserved, not zeroed: $121.05 gross ad-partner revenue, 38,057 impressions, $3.18 per 1,000 impressions, its best week since Jul 6-12 but still only about 22% of the June-early July average of $555.50 per week.",
     "DotStudios exported net sales: $31,741.04 in 1,770 charge rows less $11,727.22 in 797 adjustment rows and $14.99 in one refund = $19,998.83. Export transaction dates: Mar 25-Nov 29, 2026 (full ledger through Oct 4 plus weekly exports Oct 5-11 through Nov 23-29). January 1-March 24 coverage is not established by this file. Charges are not unique buyers or net retained revenue; never add Stripe, Apple or Roku, which overlap.",
-    "Fresh Google Ads, account 4342267711, Nov 23-Nov 29, 2026: 0 paid-campaign impressions, 0 clicks, $0 spend, 0 conversions (prior week Nov 16-Nov 22 also zero; seventh straight zero-delivery week). 122 campaigns: 1 enabled (PCSM - ElectricNow App Promotion - Android) with no reported delivery; the rest paused or removed. The Nov 30 pull succeeded on the first try. Zero is a real reported value, not missing data."
+    "Fresh Google Ads, account 4342267711, Nov 23-Nov 29, 2026: 0 paid-campaign impressions, 0 clicks, $0 spend, 0 conversions (prior week Nov 16-Nov 22 also zero; seventh straight zero-delivery week). 122 campaigns: 1 enabled (PCSM - ElectricNow App Promotion - Android) with no reported delivery; the rest paused or removed. The Nov 30 pull succeeded on the first try. Zero is a real reported value, not missing data.",
+    "Dec 2, 2026 correction: Roku Sales Activity Report for Nov 23-Nov 29 (forwarded by Michael Johnson, Dec 1) applied: Roku 9 / $100.91; visible platform sales complete at $490.27; corrected weekly sales 41 / $572.56 (DotStudios 28 / $442.69 plus 5 Apple and 8 Roku $9.99 sales missing from DotStudios). Cumulative DotStudios ledger unchanged."
   ],
   "monthlyTrendNote": "Rolling 28-day trend covers Nov 2-Nov 29, 2026 and compares against Oct 5-Nov 1, 2026 where summary comparisons are available.",
   "lastUpdated": "November 30, 2026 (Pacific)",
@@ -17751,12 +17918,12 @@ window.DASHBOARD_DATA = {
       "sourceDetail": "Fresh Stripe: Nov 23-Nov 29, 2026, 15 successful charges / $178.84 (14 purchases / $170.84: 11 Black Friday Sale at $9.99, 2 Purchase Bundle 20 at $19.98, 1 Season Pass $20.99; plus one $8.00 subscription update on Nov 24), 1 failed $8.00 charge (Nov 28) and $0 refunds, versus 1 / $20.99 in Nov 16-Nov 22, 2026. Ties to DotStudios' 13 web purchases / $160.85 except one $9.99 charge at 6:34 PM PT Nov 29 that DotStudios dates Nov 30 (UTC). Stripe overlaps DotStudios web sales and is never added to DotStudios totals."
     },
     "rokuSales": {
-      "status": "stale_preserved_no_fresh_pull",
-      "period": "Nov 16-Nov 22, 2026",
+      "status": "fresh",
+      "period": "Nov 23-Nov 29, 2026",
       "source": "Roku Sales Activity email",
-      "note": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only.",
-      "staleNote": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only.",
-      "attemptedPeriod": "Nov 23-Nov 29, 2026"
+      "note": "Fresh Roku Sales: Nov 23-Nov 29, 2026, 9 purchases / $100.91 (developer share $80.71): 8 Purchase Bundle 10 at $9.99 (Nov 24, Nov 26, Nov 27, Nov 28 and 4 on Nov 29; treated as the Librarians: The Next Chapter Season 2 Black Friday deal because they match the deal price and Roku sold no $9.99 product earlier in November) and 1 Purchase Bundle 21 at $20.99 (Nov 26), versus 2 / $41.98 in Nov 16-Nov 22, 2026. Source: Roku Sales Activity Report (Transaction Date rows Nov 24-Nov 29), forwarded by Michael Johnson on Dec 1, 2026 and applied Dec 2. DotStudios' export shows only 1 Roku-device purchase / $20.99 (the Bundle 21); the 8 $9.99 Roku sales are missing from DotStudios and are with Michael. One more $9.99 Roku sale on Nov 30 falls outside this week.",
+      "transactions": 9,
+      "gross": 100.91
     },
     "rokuAppEngagement": {
       "status": "stale_offset_window_latest_available",
@@ -18492,43 +18659,69 @@ window.DASHBOARD_DATA = {
     "sourceLabel": "Fresh DotStudios manual export"
   },
   "rokuSalesActivity": {
-    "period": "Nov 16-Nov 22, 2026",
-    "reportPeriod": "Roku Sales Activity report generated November 23, 2026 at 8:25 AM PST; report covers the last 7 weeks, with Nov 16-Nov 22, 2026 rows (by transaction date) summarized here.",
-    "source": "Roku Sales Activity email from bdp_noreply@data.roku.com",
-    "emailDate": "2026-11-23T16:25:00+00:00",
-    "emailId": "AAMkAGZhNDFjNDNhLTYwZDktNDM4OS04OGQyLTc1N2ZlMjI0YjljOABGAAAAAABShmO_Im-FSr39rhn8M5bDBwDvKLV_nde7SYUl0H8b5z1dAAPKm0PlAADvKLV_nde7SYUl0H8b5z1dAAQlRUtrAAA=",
-    "status": "stale_preserved_no_fresh_pull",
-    "transactions": 2,
-    "gross": 41.98,
-    "developerRevenue": 33.58,
+    "period": "Nov 23-Nov 29, 2026",
+    "reportPeriod": "Roku Sales Activity report forwarded by Michael Johnson on Dec 1, 2026 (covers Nov 3-Nov 30); Nov 23-Nov 29 rows by transaction date summarized here.",
+    "source": "Roku Sales Activity Report, forwarded by Michael Johnson",
+    "emailDate": "2026-12-02T00:45:04+00:00",
+    "emailId": "AAMkAGZhNDFjNDNhLTYwZDktNDM4OS04OGQyLTc1N2ZlMjI0YjljOABGAAAAAABShmO_Im-FSr39rhn8M5bDBwC_fCtlQrq5QYDU71YzKgxQAD-2Prc8AADvKLV_nde7SYUl0H8b5z1dAAQr5f-bAAA=",
+    "status": "fresh",
+    "transactions": 9,
+    "gross": 100.91,
+    "developerRevenue": 80.71,
     "daily": [
       {
-        "date": "2026-11-16",
+        "date": "2026-11-24",
+        "product": "Purchase Bundle 10",
+        "transactions": 1,
+        "gross": 9.99,
+        "developerRevenue": 7.99
+      },
+      {
+        "date": "2026-11-26",
+        "product": "Purchase Bundle 10",
+        "transactions": 1,
+        "gross": 9.99,
+        "developerRevenue": 7.99
+      },
+      {
+        "date": "2026-11-26",
         "product": "Purchase Bundle 21",
         "transactions": 1,
         "gross": 20.99,
         "developerRevenue": 16.79
       },
       {
-        "date": "2026-11-18",
-        "product": "Purchase Bundle 21",
+        "date": "2026-11-27",
+        "product": "Purchase Bundle 10",
         "transactions": 1,
-        "gross": 20.99,
-        "developerRevenue": 16.79
+        "gross": 9.99,
+        "developerRevenue": 7.99
+      },
+      {
+        "date": "2026-11-28",
+        "product": "Purchase Bundle 10",
+        "transactions": 1,
+        "gross": 9.99,
+        "developerRevenue": 7.99
+      },
+      {
+        "date": "2026-11-29",
+        "product": "Purchase Bundle 10",
+        "transactions": 4,
+        "gross": 39.96,
+        "developerRevenue": 31.96
       }
     ],
     "priorPeriod": {
-      "period": "Nov 9-Nov 15, 2026",
-      "transactions": 3,
-      "gross": 62.97,
-      "developerRevenue": 50.37
+      "period": "Nov 16-Nov 22, 2026",
+      "transactions": 2,
+      "gross": 41.98,
+      "developerRevenue": 33.58
     },
-    "deltaVsPriorGrossPct": -33.33,
-    "note": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only.",
+    "deltaVsPriorGrossPct": 140.38,
+    "note": "Fresh Roku Sales: Nov 23-Nov 29, 2026, 9 purchases / $100.91 (developer share $80.71): 8 Purchase Bundle 10 at $9.99 (Nov 24, Nov 26, Nov 27, Nov 28 and 4 on Nov 29; treated as the Librarians: The Next Chapter Season 2 Black Friday deal because they match the deal price and Roku sold no $9.99 product earlier in November) and 1 Purchase Bundle 21 at $20.99 (Nov 26), versus 2 / $41.98 in Nov 16-Nov 22, 2026. Source: Roku Sales Activity Report (Transaction Date rows Nov 24-Nov 29), forwarded by Michael Johnson on Dec 1, 2026 and applied Dec 2. DotStudios' export shows only 1 Roku-device purchase / $20.99 (the Bundle 21); the 8 $9.99 Roku sales are missing from DotStudios and are with Michael. One more $9.99 Roku sale on Nov 30 falls outside this week.",
     "trcExclusionNote": "Roku TRC emails are for the separate Roku live-channel surface outside the ElectricNOW app and are excluded from app/platform usage.",
-    "staleNote": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only.",
-    "attemptedPeriod": "Nov 23-Nov 29, 2026",
-    "dataWeek": "Nov 16-Nov 22, 2026"
+    "dataWeek": "Nov 23-Nov 29, 2026"
   },
   "rokuSalesSummary": {
     "period": "Nov 16-Nov 22, 2026",
@@ -18536,7 +18729,7 @@ window.DASHBOARD_DATA = {
     "source": "Roku Sales Activity email from bdp_noreply@data.roku.com",
     "emailDate": "2026-11-23T16:25:00+00:00",
     "emailId": "AAMkAGZhNDFjNDNhLTYwZDktNDM4OS04OGQyLTc1N2ZlMjI0YjljOABGAAAAAABShmO_Im-FSr39rhn8M5bDBwDvKLV_nde7SYUl0H8b5z1dAAPKm0PlAADvKLV_nde7SYUl0H8b5z1dAAQlRUtrAAA=",
-    "status": "stale_preserved_no_fresh_pull",
+    "status": "fresh",
     "transactions": 2,
     "gross": 41.98,
     "developerRevenue": 33.58,
@@ -18563,9 +18756,8 @@ window.DASHBOARD_DATA = {
       "developerRevenue": 50.37
     },
     "deltaVsPriorGrossPct": -33.33,
-    "note": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only.",
+    "note": "Fresh Roku Sales: Nov 23-Nov 29, 2026, 9 purchases / $100.91 (developer share $80.71): 8 Purchase Bundle 10 at $9.99 (Nov 24, Nov 26, Nov 27, Nov 28 and 4 on Nov 29; treated as the Librarians: The Next Chapter Season 2 Black Friday deal because they match the deal price and Roku sold no $9.99 product earlier in November) and 1 Purchase Bundle 21 at $20.99 (Nov 26), versus 2 / $41.98 in Nov 16-Nov 22, 2026. Source: Roku Sales Activity Report (Transaction Date rows Nov 24-Nov 29), forwarded by Michael Johnson on Dec 1, 2026 and applied Dec 2. DotStudios' export shows only 1 Roku-device purchase / $20.99 (the Bundle 21); the 8 $9.99 Roku sales are missing from DotStudios and are with Michael. One more $9.99 Roku sale on Nov 30 falls outside this week.",
     "trcExclusionNote": "Roku TRC emails are for the separate Roku live-channel surface outside the ElectricNOW app and are excluded from app/platform usage.",
-    "staleNote": "STALE Roku sales: no Roku Sales Activity Report for Nov 23-Nov 29 had arrived by the Nov 30 run (ROKU folder and sender searches; the weekly report normally lands Monday morning). The last processed report (Nov 16-Nov 22, 2026: 2 purchases / $41.98, developer share $33.58) is preserved, not zeroed. DotStudios roku-device rows show 1 purchase / $20.99 for Nov 23-Nov 29 as a cross-check only.",
     "attemptedPeriod": "Nov 23-Nov 29, 2026",
     "dataWeek": "Nov 16-Nov 22, 2026"
   },
