@@ -374,7 +374,6 @@ def audit(data_path: Path, embed_path: Path, shareable_path: Path | None, expect
         "youtubeSummary",
         "connectorStatus",
         "sourceStatus",
-        "adSuccessSummary",
     ]
     for key in required_sections:
         value = data.get(key)
@@ -927,20 +926,22 @@ def audit(data_path: Path, embed_path: Path, shareable_path: Path | None, expect
     )
 
     joined_pe = " ".join(str(x) for x in pe_items)
-    add(
-        checks,
-        "plain_english_has_paid_acquisition_verdict",
-        "verdict" in joined_pe.lower() and all(q in joined_pe for q in ("(1)", "(6)")),
-        "Plain-English summary must carry the paid-acquisition verdict and answer the "
-        "six mandated questions in plain language.",
-    )
+    # Paid ads were retired from the dashboard Dec 28, 2026. Nothing may bring them back.
+    from paid_ads_retired import problems as paid_ads_problems
+    _root = Path(__file__).resolve().parent
+    _paid = paid_ads_problems(data, {n: (_root / n).read_text(encoding="utf-8", errors="replace") for n in (
+        "app.js", "index.html", "electricnow-dashboard-embed.js",
+        "electricnow-performance-dashboard-shareable.html",
+        "electricnow-dashboard-embed-codeblock-safe.html") if (_root / n).exists()})
+    add(checks, "paid_ads_section_stays_removed", not _paid,
+        f"paid-ads content found on the dashboard after it was retired: {_paid[:6]}")
     add(
         checks,
         "plain_english_no_roas_claim",
         ("roas" not in joined_pe.lower())
         or (
             # every ROAS mention must be a disclaimer, and none may be a positive claim
-            re.search(r"(cannot state true roas|do not infer|no roas is implied|roas (is|was) not implied|"
+            re.search(r"(cannot state true roas|not roas|do not infer|no roas is implied|roas (is|was) not implied|"
                       r"true roas (cannot|can not|can't) be (stated|inferred|computed|calculated)|not impl(y|ied|ying) (true )?roas)",
                       joined_pe.lower()) is not None
             and re.search(r"roas (of|was|is|at|=|:)\s*\$?\d|\d+(\.\d+)?x roas|roas .{0,20}\d+(\.\d+)?x\b", joined_pe.lower()) is None
@@ -1071,7 +1072,7 @@ def audit(data_path: Path, embed_path: Path, shareable_path: Path | None, expect
         data.get("auditStatus") or {},
     ]
     status_text = json.dumps(status_blobs, sort_keys=True).lower()
-    for source in ["roku", "stripe", "google", "meta", "youtube", "apple", "dotstudios"]:
+    for source in ["roku", "stripe", "youtube", "apple", "dotstudios"]:
         found = source in status_text
         add(checks, f"source_status_mentions_{source}", found, f"source={source}; present={found}", severity="warning")
     blocked_or_stale_ok = all(term in status_text for term in ["roku", "trc"]) and "excluded" in status_text

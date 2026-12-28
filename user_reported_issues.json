@@ -148,5 +148,22 @@
     "controls": [
       "v2_c14_stale_while_other_conversation_upload_exists"
     ]
+  },
+  {
+    "id": "2026-12-28-paid-ads-retired",
+    "date": "2026-12-28",
+    "summary": "Owner asked to remove the paid ads section. Google Ads, Meta Ads, Roku Ads and the paid-acquisition verdict must not return on any copy. In-app ad delivery and Ionic revenue stay.",
+    "controls": [
+      "data_paid_ads_block_returns",
+      "data_paid_ads_prose_returns"
+    ]
+  },
+  {
+    "id": "2026-12-28-tvod-channel-table-stale",
+    "date": "2026-12-28",
+    "summary": "Found while removing paid ads: the 'Net revenue by channel' table read tvodTitleRevenue.channels, which stopped updating after Oct 26-Nov 1, while the weekly rebuild wrote channelBreakout.",
+    "controls": [
+      "data_tvod_channel_table_old_week"
+    ]
   }
 ]

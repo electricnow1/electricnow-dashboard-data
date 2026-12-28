@@ -374,3 +374,15 @@ legacy label, and the real Oct 26/27 page text (shows 4) must each FAIL; current
 **Weekly data step:** each refresh must write `contentUsage.onDemand.viewing` from the same GA4 pull as the scorecard
 (video_start / video_complete users and events with channel_title not in live_channels.json, overall and by platform,
 current and prior week), labelled "Internal GA4 pull, property 497892271".
+
+## Addendum — December 28, 2026: paid ads section retired
+
+The Google Ads and Meta Ads sections, Roku Ads notes and the paid-acquisition verdict were removed at the owner's request.
+Do not pull Google Ads or search for Meta reports, and do not write those blocks or discuss them in the summary.
+`paid_ads_retired.py` strips the blocks during regen; gate check `paid_ads_section_stays_removed` (and `paid_ads_data_stays_removed`) fails if they return
+in the data, the text or any renderer. It replaces the old check that required a paid-acquisition verdict.
+In-app ad delivery (DotStudios) and ad-partner revenue (Ionic) are not paid ads and stay on the dashboard.
+
+Also December 28, 2026: the "Net revenue by channel" table must add up to the week's title sales
+(`tvod_channel_table_matches_week_total`). It had shown Oct 26-Nov 1 rows since November because the page and the weekly
+rebuild used different field names; regen now keeps them the same.
